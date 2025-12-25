@@ -1,0 +1,17 @@
+{
+    "name": "json-sail",
+    "dockerComposeFile": [
+        "../docker-compose.yaml"
+    ],
+    "service": "json-sail",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+    "workspaceFolder": "/workspace",
+    "shutdownAction": "stopCompose",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "sumneko.lua"
+            ]
+        }
+    }
+}

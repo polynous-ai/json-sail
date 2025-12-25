@@ -1,0 +1,9 @@
+services:
+  json-sail:
+    build:
+      context: .
+      target: debug
+    volumes:
+      - ./:/workspace
+    env_file:
+      - .env
